@@ -8,7 +8,7 @@ from monai.transforms import (
     EnsureChannelFirstd,
     LoadImaged,
     Orientationd,
-    ScalingIntensityd,
+    ScaleIntensityd,
 )
 
 
@@ -38,6 +38,7 @@ def run_3d_segmentation(file_path: str):
             Orientationd(
                 keys=["image"], axcodes="RAS"
             ),  # Standardize medical spatial orientation
+            ScaleIntensityd(keys=["image"]),
         ]
     )
 
