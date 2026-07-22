@@ -2,6 +2,8 @@
 
 An advanced, privacy-compliant AI assistant designed for radiologists to orchestrate 3D volumetric medical imaging workflows. The system integrates a **Transformer-based Vision pipeline (Swin UNETR)** for 3D semantic segmentation with an **Agentic Orchestrator (LangChain + Local Llama 3 via Ollama)** to dynamically parse clinical queries, process high-dimensional spatial data, and generate structured diagnostic reports.
 
+📖 New to the domain or the stack? See **[CONCEPTS.md](CONCEPTS.md)** for a full glossary of the medical imaging and engineering concepts used in this project.
+
 ---
 
 ## 🚀 Key Architectural Pillars

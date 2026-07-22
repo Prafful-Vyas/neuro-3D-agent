@@ -2,7 +2,6 @@ import os
 
 import nibabel as nib
 import numpy as np
-import torch
 from monai.transforms import (
     Compose,
     EnsureChannelFirstd,
